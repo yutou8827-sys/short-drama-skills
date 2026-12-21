@@ -1,0 +1,4 @@
+interface:
+  display_name: "短剧剧本→Seedance视频分镜脚本"
+  short_description: "把剧本转换成16:9横屏3D动漫视频分镜脚本"
+  default_prompt: "用 $seedance-2-0-manga-storyboard 把以下短剧剧本改写成 Seedance 2.0 视频分镜脚本。"

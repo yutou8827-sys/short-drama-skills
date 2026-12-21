@@ -1,0 +1,4 @@
+interface:
+  display_name: "抖音女频短剧·小说原文创作"
+  short_description: "负责女频短剧小说原文、人物冲突与强逻辑剧情"
+  default_prompt: "用 $douyin-female-short-drama-writer 创作或续写以下抖音女频短剧小说原文。"

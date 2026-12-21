@@ -1,0 +1,4 @@
+interface:
+  display_name: "小说原文→竖屏短剧剧本"
+  short_description: "把小说原文改写成固定格式的可拍摄短剧剧本"
+  default_prompt: "用 $novel-to-short-drama-script 把这段小说原文改编成竖屏短剧剧本，只输出剧本正文。"
